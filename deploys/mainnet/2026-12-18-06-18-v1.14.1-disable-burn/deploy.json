@@ -65,6 +65,7 @@
       }
     ],
     "digest": "2c160f3489ccfa61acaee866bd9ea76912c39b95f4908e43a664a9b86155f4bf",
-    "firstNonce": 0
+    "firstNonce": 0,
+    "attempt": 1
   }
 }
