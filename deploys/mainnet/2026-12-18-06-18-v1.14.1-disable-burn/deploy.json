@@ -60,25 +60,20 @@
         }
       ],
       "confirmed": true
+    },
+    {
+      "type": "multisig",
+      "signer": "0x1BB548A5F9237f0EFcb6919bbb698BC53A7bd3b8",
+      "signerType": "gnosis.api.airgap",
+      "gnosisTransactionHash": "0xa19c0f20b386992ba84c2074fb2ca58b7f3b74361fd5e1ec882161f87e98e9ad",
+      "multisig": "0xBE1685C81aA44FF9FB319dD389addd9374383e90",
+      "confirmed": false
     }
   ],
   "upgrade": "v1.14.1-disable-burn",
   "upgradePath": "script/releases/v1.14.1-disable-burn",
-  "phase": "multisig_start",
+  "phase": "multisig_wait_signers",
   "chainId": 1,
   "startTime": "Fri Dec 18 2026 06:18:48 GMT+0800 (Central Indonesia Time)",
-  "startTimestamp": 1797545928.204,
-  "pendingSafe": {
-    "signerType": "gnosis.api.airgap",
-    "nonce": 88,
-    "attempt": 1,
-    "request": {
-      "safeTxHash": "0xa19c0f20b386992ba84c2074fb2ca58b7f3b74361fd5e1ec882161f87e98e9ad",
-      "safeAddress": "0xBE1685C81aA44FF9FB319dD389addd9374383e90",
-      "senderAddress": "0x1BB548A5F9237f0EFcb6919bbb698BC53A7bd3b8",
-      "stateUpdates": [],
-      "deployedContracts": [],
-      "empty": false
-    }
-  }
+  "startTimestamp": 1797545928.204
 }
