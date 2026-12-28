@@ -75,12 +75,12 @@
       "signerType": "gnosis.api.ledger",
       "gnosisTransactionHash": "0xfa27ab7add03da5266e8b65643fedcd76c58c06bc0f2ba7dde22c6d9f1c5bb47",
       "multisig": "0x461854d84Ee845F905e0eCf6C288DDEEb4A9533F",
-      "confirmed": false
+      "confirmed": true
     }
   ],
   "upgrade": "v1.14.1-disable-burn",
   "upgradePath": "script/releases/v1.14.1-disable-burn",
-  "phase": "multisig_wait_confirm",
+  "phase": "complete",
   "chainId": 1,
   "startTime": "Fri Dec 18 2026 06:18:48 GMT+0800 (Central Indonesia Time)",
   "startTimestamp": 1797545928.204

@@ -1,6 +1,6 @@
 {
   "id": "mainnet",
-  "deployedVersion": "1.13.1",
+  "deployedVersion": "1.14.1",
   "contracts": {
     "static": {
       "PauserRegistry_Impl": {
@@ -48,15 +48,15 @@
         }
       },
       "EigenPod_Impl": {
-        "address": "0x53cC2D82E08370Fe1e44a96f69CEc7d5b54ae868",
+        "address": "0x706b6196BFF23D4294E2Fc5D59e4757b277A981a",
         "contract": "EigenPod_Impl",
         "singleton": true,
-        "deployedBytecodeHash": "0x1e0fedbec021731e3dcb651acba0776066f82ccabf38a7f3d2026a38103e29b4",
+        "deployedBytecodeHash": "0x24dd2a92a5e58ef49c1b2f0c59ff35b457f2925e64faad3e72414cb7729480bb",
         "lastUpdatedIn": {
-          "name": "2026-01-16-15-12-v1.9.0-slashing-ux",
+          "name": "2026-12-18-06-18-v1.14.1-disable-burn",
           "phase": "eoa_wait_confirm",
-          "segment": 3,
-          "signer": "0xF2D7291715D222e5C0A1a433BAC7B609A9D32907"
+          "segment": 0,
+          "signer": "0xfaf83431c4A3cC41420267f6433ebE7dd0B50f4F"
         }
       },
       "EigenPodManager_Proxy": {
@@ -70,15 +70,15 @@
         }
       },
       "EigenPodManager_Impl": {
-        "address": "0xd22dd829779ADBf3869fb224F703452f7F95E9dB",
+        "address": "0xF7f7D16a098E594D01E395099c11C8aC28d668e7",
         "contract": "EigenPodManager_Impl",
         "singleton": true,
-        "deployedBytecodeHash": "0x17287f78a20280e2630db9efef4fc403411f2204f9c1ac40107cc740e0eef079",
+        "deployedBytecodeHash": "0x4a6398b9597245d652e5f6e9897630ec4091ccc6a5694436b135b1c0255f387e",
         "lastUpdatedIn": {
-          "name": "2026-01-16-15-12-v1.9.0-slashing-ux",
+          "name": "2026-12-18-06-18-v1.14.1-disable-burn",
           "phase": "eoa_wait_confirm",
-          "segment": 3,
-          "signer": "0xF2D7291715D222e5C0A1a433BAC7B609A9D32907"
+          "segment": 0,
+          "signer": "0xfaf83431c4A3cC41420267f6433ebE7dd0B50f4F"
         }
       },
       "DelegationManager_Proxy": {
@@ -92,15 +92,15 @@
         }
       },
       "DelegationManager_Impl": {
-        "address": "0x6a8BEd4062C895130E2d09bA442D3eCEAd5Df6c2",
+        "address": "0xdEB0986b082612ecA0FC90F0da2697D684796F1C",
         "contract": "DelegationManager_Impl",
         "singleton": true,
-        "deployedBytecodeHash": "0x1a5032ddc5ff75afe64ee5e9b15579d9d523cd51ed26f9f71eab67db67146510",
+        "deployedBytecodeHash": "0x1f6f13f9f835ebd05fdc6ed1ccb3fb5bc2f57ad33a70a2f261787177f89430d1",
         "lastUpdatedIn": {
-          "name": "2026-08-17-16-51-v1.13.1-rounding-bug-fix",
+          "name": "2026-12-18-06-18-v1.14.1-disable-burn",
           "phase": "eoa_wait_confirm",
           "segment": 0,
-          "signer": "0x9B0098A38548b8B71473B0123A38B90bd882d49E"
+          "signer": "0xfaf83431c4A3cC41420267f6433ebE7dd0B50f4F"
         }
       },
       "RewardsCoordinator_Proxy": {
@@ -292,15 +292,15 @@
         }
       },
       "AllocationManager_Impl": {
-        "address": "0xdA2A68D318A571dD550F2EcbCb09bf50497e97C4",
+        "address": "0x1090578ED36e37D349780907CA8C73c02817fde8",
         "contract": "AllocationManager_Impl",
         "singleton": true,
-        "deployedBytecodeHash": "0xf668a497586c6057c5215a18b5a30c947b1d51b7959ab50f4d8f9119a1030411",
+        "deployedBytecodeHash": "0x8b2819c7e2db47d6c5c6a3433c6d5c2e5abf922b891df93787cf2fccd32f8e82",
         "lastUpdatedIn": {
-          "name": "2026-01-16-15-12-v1.9.0-slashing-ux",
+          "name": "2026-12-18-06-18-v1.14.1-disable-burn",
           "phase": "eoa_wait_confirm",
-          "segment": 3,
-          "signer": "0xF2D7291715D222e5C0A1a433BAC7B609A9D32907"
+          "segment": 0,
+          "signer": "0xfaf83431c4A3cC41420267f6433ebE7dd0B50f4F"
         }
       },
       "AllocationManager_Proxy": {
@@ -544,15 +544,15 @@
         }
       },
       "AllocationManagerView_Impl": {
-        "address": "0x0D4e5723daAD06510CFd6864b8eB8a08CF0c4a34",
+        "address": "0x6c74b7b1876B3d8677C82E2555a376949320c4f0",
         "contract": "AllocationManagerView_Impl",
         "singleton": true,
-        "deployedBytecodeHash": "0x667ab1af22198e8962972b05e1c8fc6b3b91d535cbacfdcd5098456762e72125",
+        "deployedBytecodeHash": "0xb4d2132285d5361fa0a1bf23677b182929fcb72910156b8d28248b9d98eb724e",
         "lastUpdatedIn": {
-          "name": "2026-01-16-15-12-v1.9.0-slashing-ux",
+          "name": "2026-12-18-06-18-v1.14.1-disable-burn",
           "phase": "eoa_wait_confirm",
-          "segment": 3,
-          "signer": "0xF2D7291715D222e5C0A1a433BAC7B609A9D32907"
+          "segment": 0,
+          "signer": "0xfaf83431c4A3cC41420267f6433ebE7dd0B50f4F"
         }
       },
       "EmissionsController_Proxy": {
@@ -568,15 +568,15 @@
         }
       },
       "EmissionsController_Impl": {
-        "address": "0x29Db9526F3A95F3059A5d3a9A05B611eBA7dcA01",
+        "address": "0xD61A21b6d52a65D9EfD5525D1d6CbDe7263a3918",
         "contract": "EmissionsController_Impl",
         "singleton": true,
-        "deployedBytecodeHash": "0xe2a12a5d409bbcccfe18ee3531f0b17217e2af6ddecb2cdc9166f29edea92e02",
+        "deployedBytecodeHash": "0xd0ce6e7708966467c799c9d1f0ac6b404ffe0134e011fb0aa2d3913f521b007d",
         "lastUpdatedIn": {
-          "name": "2026-03-02-14-33-v1.12.0-incentive-council",
+          "name": "2026-12-18-06-18-v1.14.1-disable-burn",
           "phase": "eoa_wait_confirm",
           "segment": 0,
-          "signer": "0x9B0098A38548b8B71473B0123A38B90bd882d49E"
+          "signer": "0xfaf83431c4A3cC41420267f6433ebE7dd0B50f4F"
         }
       },
       "DurationVaultStrategy_Impl": {
@@ -739,6 +739,6 @@
       }
     ]
   },
-  "latestDeployedCommit": "feae3c7a23afbbdf3a5b2fbab02cf0c5ebba307a",
+  "latestDeployedCommit": "1c399f46b8fc8674f135712e8dbd33f80c29126f",
   "chainId": 1
 }
