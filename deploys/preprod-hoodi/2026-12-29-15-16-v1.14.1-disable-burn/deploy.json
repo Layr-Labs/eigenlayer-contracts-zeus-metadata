@@ -25,8 +25,47 @@
   "metadata": [],
   "upgrade": "v1.14.1-disable-burn",
   "upgradePath": "script/releases/v1.14.1-disable-burn",
-  "phase": "eoa_validate",
+  "phase": "eoa_start",
   "chainId": 560048,
   "startTime": "Tue Dec 29 2026 15:16:52 GMT+0800 (Central Indonesia Time)",
-  "startTimestamp": 1798528612.072
+  "startTimestamp": 1798528612.072,
+  "broadcast": {
+    "signer": "0xDA29BB71669f46F2a779b4b62f03644A84eE3479",
+    "stateUpdates": [],
+    "deployedContracts": [
+      {
+        "address": "0xDDf93De2A7fCa3b3714Db17a3481b34078744767",
+        "contract": "AllocationManagerView_Impl",
+        "singleton": true
+      },
+      {
+        "address": "0x4De2A43FC55CDC630A52FF12816bbcf44C6eC903",
+        "contract": "AllocationManager_Impl",
+        "singleton": true
+      },
+      {
+        "address": "0xF1Df78777fAf29F3CfeC6Bc7Adeb9d540C8d095F",
+        "contract": "DelegationManager_Impl",
+        "singleton": true
+      },
+      {
+        "address": "0x2C06eC772Df3BbD51a0d1fFA35e07335CE93f414",
+        "contract": "EigenPodManager_Impl",
+        "singleton": true
+      },
+      {
+        "address": "0x968b4CC8C3c9f04fa0618b87Db6aC896e3d7D956",
+        "contract": "EigenPod_Impl",
+        "singleton": true
+      },
+      {
+        "address": "0xD7883c268f76A4E95b26A2542d685f5B7cB2FdF2",
+        "contract": "EmissionsController_Impl",
+        "singleton": true
+      }
+    ],
+    "previous": 1792583054006,
+    "digest": "6cba6928e0ffb9f2721b4d9bba9fbff2977ec700d92239a878f10fb658b6beaf",
+    "firstNonce": 549
+  }
 }
