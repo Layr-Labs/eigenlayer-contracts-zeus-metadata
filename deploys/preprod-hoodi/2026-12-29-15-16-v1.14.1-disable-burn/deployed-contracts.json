@@ -1,0 +1,76 @@
+{
+  "contracts": [
+    {
+      "address": "0xDDf93De2A7fCa3b3714Db17a3481b34078744767",
+      "contract": "AllocationManagerView_Impl",
+      "singleton": true,
+      "deployedBytecodeHash": "0xb4d2132285d5361fa0a1bf23677b182929fcb72910156b8d28248b9d98eb724e",
+      "lastUpdatedIn": {
+        "name": "2026-12-29-15-16-v1.14.1-disable-burn",
+        "phase": "eoa_wait_confirm",
+        "segment": 0,
+        "signer": "0xDA29BB71669f46F2a779b4b62f03644A84eE3479"
+      }
+    },
+    {
+      "address": "0x4De2A43FC55CDC630A52FF12816bbcf44C6eC903",
+      "contract": "AllocationManager_Impl",
+      "singleton": true,
+      "deployedBytecodeHash": "0x8b2819c7e2db47d6c5c6a3433c6d5c2e5abf922b891df93787cf2fccd32f8e82",
+      "lastUpdatedIn": {
+        "name": "2026-12-29-15-16-v1.14.1-disable-burn",
+        "phase": "eoa_wait_confirm",
+        "segment": 0,
+        "signer": "0xDA29BB71669f46F2a779b4b62f03644A84eE3479"
+      }
+    },
+    {
+      "address": "0xF1Df78777fAf29F3CfeC6Bc7Adeb9d540C8d095F",
+      "contract": "DelegationManager_Impl",
+      "singleton": true,
+      "deployedBytecodeHash": "0x1f6f13f9f835ebd05fdc6ed1ccb3fb5bc2f57ad33a70a2f261787177f89430d1",
+      "lastUpdatedIn": {
+        "name": "2026-12-29-15-16-v1.14.1-disable-burn",
+        "phase": "eoa_wait_confirm",
+        "segment": 0,
+        "signer": "0xDA29BB71669f46F2a779b4b62f03644A84eE3479"
+      }
+    },
+    {
+      "address": "0x2C06eC772Df3BbD51a0d1fFA35e07335CE93f414",
+      "contract": "EigenPodManager_Impl",
+      "singleton": true,
+      "deployedBytecodeHash": "0x4a6398b9597245d652e5f6e9897630ec4091ccc6a5694436b135b1c0255f387e",
+      "lastUpdatedIn": {
+        "name": "2026-12-29-15-16-v1.14.1-disable-burn",
+        "phase": "eoa_wait_confirm",
+        "segment": 0,
+        "signer": "0xDA29BB71669f46F2a779b4b62f03644A84eE3479"
+      }
+    },
+    {
+      "address": "0x968b4CC8C3c9f04fa0618b87Db6aC896e3d7D956",
+      "contract": "EigenPod_Impl",
+      "singleton": true,
+      "deployedBytecodeHash": "0x24dd2a92a5e58ef49c1b2f0c59ff35b457f2925e64faad3e72414cb7729480bb",
+      "lastUpdatedIn": {
+        "name": "2026-12-29-15-16-v1.14.1-disable-burn",
+        "phase": "eoa_wait_confirm",
+        "segment": 0,
+        "signer": "0xDA29BB71669f46F2a779b4b62f03644A84eE3479"
+      }
+    },
+    {
+      "address": "0xD7883c268f76A4E95b26A2542d685f5B7cB2FdF2",
+      "contract": "EmissionsController_Impl",
+      "singleton": true,
+      "deployedBytecodeHash": "0xd0ce6e7708966467c799c9d1f0ac6b404ffe0134e011fb0aa2d3913f521b007d",
+      "lastUpdatedIn": {
+        "name": "2026-12-29-15-16-v1.14.1-disable-burn",
+        "phase": "eoa_wait_confirm",
+        "segment": 0,
+        "signer": "0xDA29BB71669f46F2a779b4b62f03644A84eE3479"
+      }
+    }
+  ]
+}
