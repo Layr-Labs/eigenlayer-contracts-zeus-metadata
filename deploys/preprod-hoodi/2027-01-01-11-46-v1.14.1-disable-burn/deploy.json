@@ -1,7 +1,7 @@
 {
   "name": "2027-01-01-11-46-v1.14.1-disable-burn",
   "env": "preprod-hoodi",
-  "segmentId": 1,
+  "segmentId": 2,
   "segments": [
     {
       "type": "eoa",
@@ -67,12 +67,12 @@
       "signerType": "gnosis.api.eoa",
       "gnosisTransactionHash": "0x3a3fd17a853eae31cc261a66ffe623f9023bfb47c8d18959bc9158632671f556",
       "multisig": "0x88A001Dc1E5C7470c1CC44f455AF45458850024E",
-      "confirmed": false
+      "confirmed": true
     }
   ],
   "upgrade": "v1.14.1-disable-burn",
   "upgradePath": "script/releases/v1.14.1-disable-burn",
-  "phase": "multisig_wait_confirm",
+  "phase": "multisig_start",
   "chainId": 560048,
   "startTime": "Fri Jan 01 2027 11:46:12 GMT+0800 (Central Indonesia Time)",
   "startTimestamp": 1798775172.071
