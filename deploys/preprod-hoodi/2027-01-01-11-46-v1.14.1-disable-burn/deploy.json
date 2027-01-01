@@ -75,5 +75,18 @@
   "phase": "multisig_start",
   "chainId": 560048,
   "startTime": "Fri Jan 01 2027 11:46:12 GMT+0800 (Central Indonesia Time)",
-  "startTimestamp": 1798775172.071
+  "startTimestamp": 1798775172.071,
+  "pendingSafe": {
+    "signerType": "gnosis.onchain.eoa",
+    "nonce": 10,
+    "attempt": 1,
+    "request": {
+      "safeTxHash": "0x210c9a6cb1529e954370854d414080b1d6113f4eec3f3814951f6651455377fc",
+      "safeAddress": "0x0132adD08860485Cf243B473aB0E912154C565C3",
+      "senderAddress": "0xDA29BB71669f46F2a779b4b62f03644A84eE3479",
+      "stateUpdates": [],
+      "deployedContracts": [],
+      "empty": false
+    }
+  }
 }
