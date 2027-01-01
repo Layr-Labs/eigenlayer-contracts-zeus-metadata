@@ -1,0 +1,6 @@
+{
+  "forge": {},
+  "code": 0,
+  "stdout": "{}\n",
+  "stderr": "Warning: Found unknown `gas_limit` config key in section `fuzz` defined in foundry.toml.\nWarning: Found unknown `optimizer` config key in section `fuzz` defined in foundry.toml.\nWarning: Found unknown `optimizer` config key in section `fuzz` defined in foundry.toml.\nWarning: Found unknown `optimizer` config key in section `fuzz` defined in foundry.toml.\nWarning: Found unknown `optimizer` config key in section `fuzz` defined in foundry.toml.\nWarning: no tests match the provided pattern:\n\tno-match-test: `queueUpgrade`\n\tmatch-path: `script/releases/v1.14.1-disable-burn/1-deployImplementations.s.sol`\n\tno-match-path: `override-empty-path`\n\n"
+}
