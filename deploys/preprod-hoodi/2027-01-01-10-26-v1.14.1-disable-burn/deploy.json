@@ -1,7 +1,7 @@
 {
   "name": "2027-01-01-10-26-v1.14.1-disable-burn",
   "env": "preprod-hoodi",
-  "segmentId": 0,
+  "segmentId": 1,
   "segments": [
     {
       "type": "eoa",
@@ -59,12 +59,12 @@
           "singleton": true
         }
       ],
-      "confirmed": false
+      "confirmed": true
     }
   ],
   "upgrade": "v1.14.1-disable-burn",
   "upgradePath": "script/releases/v1.14.1-disable-burn",
-  "phase": "eoa_wait_confirm",
+  "phase": "multisig_start",
   "chainId": 560048,
   "startTime": "Fri Jan 01 2027 10:26:41 GMT+0800 (Central Indonesia Time)",
   "startTimestamp": 1798770401.623
