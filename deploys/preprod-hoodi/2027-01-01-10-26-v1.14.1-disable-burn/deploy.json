@@ -1,7 +1,7 @@
 {
   "name": "2027-01-01-10-26-v1.14.1-disable-burn",
   "env": "preprod-hoodi",
-  "segmentId": 1,
+  "segmentId": 2,
   "segments": [
     {
       "type": "eoa",
@@ -59,6 +59,13 @@
           "singleton": true
         }
       ],
+      "confirmed": true
+    },
+    {
+      "type": "multisig",
+      "signer": "0xDA29BB71669f46F2a779b4b62f03644A84eE3479",
+      "signerType": "gnosis.api.eoa",
+      "multisig": "0x88A001Dc1E5C7470c1CC44f455AF45458850024E",
       "confirmed": true
     }
   ],
