@@ -1,7 +1,7 @@
 {
   "name": "2027-01-01-14-39-v1.14.1-disable-burn",
   "env": "testnet-sepolia",
-  "segmentId": 1,
+  "segmentId": 2,
   "segments": [
     {
       "type": "eoa",
@@ -60,6 +60,15 @@
         }
       ],
       "confirmed": true
+    },
+    {
+      "type": "multisig",
+      "signer": "0xDA29BB71669f46F2a779b4b62f03644A84eE3479",
+      "signerType": "gnosis.onchain.eoa",
+      "gnosisTransactionHash": "0x7291372c9dedf857ed0d951a5a28ed95728ffa44a8ee79e38c2465d9bd3bef6e",
+      "multisig": "0xb094Ba769b4976Dc37fC689A76675f31bc4923b0",
+      "confirmed": true,
+      "immediateExecutionHash": "0xee6f5d650a34b47d03af2cfeef2f1b437d1523a8d617b018799b9f35bca2db26"
     }
   ],
   "upgrade": "v1.14.1-disable-burn",
@@ -67,19 +76,5 @@
   "phase": "multisig_start",
   "chainId": 11155111,
   "startTime": "Fri Jan 01 2027 14:39:39 GMT+0800 (Central Indonesia Time)",
-  "startTimestamp": 1798785579.65,
-  "pendingSafe": {
-    "signerType": "gnosis.onchain.eoa",
-    "nonce": 128,
-    "attempt": 2,
-    "outerHash": "0xee6f5d650a34b47d03af2cfeef2f1b437d1523a8d617b018799b9f35bca2db26",
-    "request": {
-      "safeTxHash": "0x7291372c9dedf857ed0d951a5a28ed95728ffa44a8ee79e38c2465d9bd3bef6e",
-      "safeAddress": "0xb094Ba769b4976Dc37fC689A76675f31bc4923b0",
-      "senderAddress": "0xDA29BB71669f46F2a779b4b62f03644A84eE3479",
-      "stateUpdates": [],
-      "deployedContracts": [],
-      "empty": false
-    }
-  }
+  "startTimestamp": 1798785579.65
 }
