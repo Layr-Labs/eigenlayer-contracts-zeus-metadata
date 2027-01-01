@@ -25,7 +25,7 @@
   "metadata": [],
   "upgrade": "v1.14.1-disable-burn",
   "upgradePath": "script/releases/v1.14.1-disable-burn",
-  "phase": "",
+  "phase": "eoa_validate",
   "chainId": 11155111,
   "startTime": "Fri Jan 01 2027 14:39:39 GMT+0800 (Central Indonesia Time)",
   "startTimestamp": 1798785579.65
