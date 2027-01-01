@@ -79,7 +79,8 @@
   "pendingSafe": {
     "signerType": "gnosis.onchain.eoa",
     "nonce": 10,
-    "attempt": 1,
+    "attempt": 2,
+    "outerHash": "0xe8a19b8dc6a2ba412b68ddfc5f3d43ab776cc06c68cb2cf58dfea079a9a7d8a0",
     "request": {
       "safeTxHash": "0x210c9a6cb1529e954370854d414080b1d6113f4eec3f3814951f6651455377fc",
       "safeAddress": "0x0132adD08860485Cf243B473aB0E912154C565C3",
