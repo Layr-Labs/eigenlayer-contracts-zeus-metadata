@@ -72,7 +72,7 @@
   ],
   "upgrade": "v1.14.1-disable-burn",
   "upgradePath": "script/releases/v1.14.1-disable-burn",
-  "phase": "multisig_wait_signers",
+  "phase": "multisig_execute",
   "chainId": 560048,
   "startTime": "Fri Jan 01 2027 11:46:12 GMT+0800 (Central Indonesia Time)",
   "startTimestamp": 1798775172.071
